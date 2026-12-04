@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://suihhljhoa20"]
+
+[ext_resource type="Script" uid="uid://bklgmx4gmvcim" path="res://Scripts/flor.gd" id="1_2r1ee"]
+[ext_resource type="Texture2D" uid="uid://bmo2iana67rj6" path="res://Imagenes/Inicio.jpg" id="2_kitvw"]
+[ext_resource type="Script" uid="uid://5utivhytwal6" path="res://Scripts/flor_animada.gd" id="3_kitvw"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kitvw"]
+bg_color = Color(0.6, 0.6, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ks478"]
+bg_color = Color(0.6, 0.6, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kvvpy"]
+bg_color = Color(0.563283, 0.6479009, 0.14538881, 1)
+
+[node name="flor" type="Control" unique_id=1592205171]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2r1ee")
+
+[node name="Fondo2" type="ColorRect" parent="." unique_id=1541162171]
+layout_mode = 0
+offset_left = 228.0
+offset_top = 84.0
+offset_right = 251.41728
+offset_bottom = 102.11405
+scale = Vector2(28.739466, 16.064878)
+
+[node name="Fondo" type="TextureRect" parent="." unique_id=1440929662]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_kitvw")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="FlorAnimada" type="Node2D" parent="." unique_id=1377043792]
+position = Vector2(567, 402.00003)
+scale = Vector2(1.5, 1.5)
+script = ExtResource("3_kitvw")
+
+[node name="accion" type="Button" parent="." unique_id=545125348]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 164.0
+offset_right = 709.0
+offset_bottom = 216.0
+
+[node name="contador" type="Label" parent="." unique_id=546588082]
+layout_mode = 0
+offset_left = 428.0
+offset_top = 78.0
+offset_right = 724.0
+offset_bottom = 147.0
+theme_override_font_sizes/font_size = 50
+
+[node name="volver" type="Button" parent="." unique_id=984342983]
+layout_mode = 0
+offset_left = 33.0
+offset_top = 549.0
+offset_right = 136.0
+offset_bottom = 581.0
+text = "Volver"
+
+[node name="PanelEmocion" type="ColorRect" parent="." unique_id=1841342229]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05882353, 0.078431375, 0.10980392, 0.9607843)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelEmocion" unique_id=764290518]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 219.0
+offset_right = 975.0
+offset_bottom = 513.0
+alignment = 1
+
+[node name="PreguntaEmocion" type="Label" parent="PanelEmocion/VBoxContainer" unique_id=1024473997]
+layout_mode = 2
+
+[node name="FilaCaritas" type="HBoxContainer" parent="PanelEmocion/VBoxContainer" unique_id=2043059593]
+layout_mode = 2
+
+[node name="ansioso" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=1943502047]
+layout_mode = 2
+text = "Muy Ansioso"
+
+[node name="nervioso" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=309738905]
+layout_mode = 2
+text = "Nervioso"
+
+[node name="tranquilo" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=1788235593]
+layout_mode = 2
+text = "Tranquilo"
+
+[node name="intro" type="ColorRect" parent="." unique_id=1293026357]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1764706, 0.29803923, 0.24313726, 0.74509805)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="intro" unique_id=1728482694]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 181.0
+offset_right = 1141.0
+offset_bottom = 555.0
+
+[node name="intruccion" type="Label" parent="intro/VBoxContainer" unique_id=1375577571]
+layout_mode = 2
+text = "¡Vamos a dibujar un arcoíris gigante!
+1. Mantén presionado el botón mientras tomas aire lento y miras subir los colores.
+2. Sostén el aire un instante cuando aparezca la estrella dorada en la cima.
+3. Suelta el botón y bota el aire despacio mientras bajan las estrellas.
+✨ ¡Tu turno fuera de la pantalla! Después de practicar aquí, intenta hacer el mismo arcoíris grande en el aire levantando tus propios brazos mientras respiras.
+"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="entendido" type="Button" parent="intro/VBoxContainer" unique_id=1544838565]
+custom_minimum_size = Vector2(240, 55)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_kitvw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ks478")
+theme_override_styles/hover = SubResource("StyleBoxFlat_kvvpy")
+text = "Entendido"

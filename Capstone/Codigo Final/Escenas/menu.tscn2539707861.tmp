@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://be38nbystb0of"]
+
+[ext_resource type="Texture2D" uid="uid://bm3v3xpgy1lv" path="res://Imagenes/Screenshot 2026-10-09 005945.png" id="1_lnt83"]
+[ext_resource type="Script" uid="uid://b8uy38psijy6b" path="res://Scripts/menu.gd" id="1_p25xy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p25xy"]
+bg_color = Color(0.1254902, 0.6, 0.16078432, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_17m5t"]
+bg_color = Color(0.1254902, 0.6, 0.16078432, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cp3rd"]
+bg_color = Color(0.8235294, 0.7411765, 0.1882353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kim34"]
+bg_color = Color(0.1254902, 0.6, 0.16078432, 1)
+
+[node name="Menu" type="Control" unique_id=1684065589]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_p25xy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=632078414]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.0072676, 1.0169492)
+color = Color(0.24705882, 0.29411766, 0.5647059, 1)
+
+[node name="fondo" type="TextureRect" parent="." unique_id=1044765645]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_lnt83")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=230109997]
+layout_mode = 0
+offset_left = 388.00003
+offset_top = 177.99997
+offset_right = 686.2144
+offset_bottom = 438.99997
+scale = Vector2(1.2583988, 1.1144385)
+theme_override_constants/separation = 15
+
+[node name="Play" type="Button" parent="VBoxContainer" unique_id=1627686275]
+layout_mode = 2
+theme_override_constants/line_spacing = 0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_p25xy")
+text = "Jugar"
+
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=1645336313]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_17m5t")
+theme_override_styles/hover = SubResource("StyleBoxFlat_cp3rd")
+text = "Opciones"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=440031007]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_kim34")
+text = "Salir"
+
+[connection signal="pressed" from="VBoxContainer/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="VBoxContainer/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]

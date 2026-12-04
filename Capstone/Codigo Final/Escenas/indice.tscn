@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://bhwalobpsfrpa"]
+
+[ext_resource type="Script" uid="uid://tesl6misa2x" path="res://Scripts/indice.gd" id="1_54per"]
+[ext_resource type="Texture2D" uid="uid://dk7jjo6utjeno" path="res://Imagenes/dia.jpg" id="2_x8pg8"]
+[ext_resource type="Texture2D" uid="uid://5eeudaymqj0h" path="res://Imagenes/arcoiris.png" id="3_exbme"]
+[ext_resource type="Texture2D" uid="uid://03p84x8iifcp" path="res://Imagenes/image_6939b7.png" id="3_x8pg8"]
+[ext_resource type="Texture2D" uid="uid://b5awnd0otuj7h" path="res://Imagenes/flor.png" id="4_x8pg8"]
+
+[node name="Indice" type="Control" unique_id=611095852]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -1.0
+offset_top = -1.0
+offset_right = -1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_54per")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=48391384]
+layout_mode = 0
+offset_right = 1148.0
+offset_bottom = 646.0
+texture = ExtResource("2_x8pg8")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Circulo" type="Button" parent="." unique_id=146751428]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = -1
+offset_left = -6.0
+offset_top = 5.0
+offset_right = 435.0
+offset_bottom = 419.0
+icon = ExtResource("3_x8pg8")
+flat = true
+expand_icon = true
+
+[node name="Arcoiris" type="Button" parent="." unique_id=326207184]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 1
+anchors_preset = -1
+offset_left = 744.0
+offset_top = 18.0
+offset_right = 1110.0
+offset_bottom = 386.0
+icon = ExtResource("3_exbme")
+flat = true
+expand_icon = true
+
+[node name="Flor" type="TextureButton" parent="." unique_id=1947690182]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 1
+anchors_preset = -1
+offset_left = 380.0
+offset_top = 21.0
+offset_right = 1412.0
+offset_bottom = 1073.3821
+scale = Vector2(0.36184713, 0.35158333)
+texture_normal = ExtResource("4_x8pg8")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="volver" type="Button" parent="." unique_id=942206988]
+layout_mode = 0
+offset_left = 18.0
+offset_top = 589.0
+offset_right = 154.0
+offset_bottom = 621.0
+text = "Volver"
+
+[connection signal="pressed" from="Circulo" to="." method="_on_circulo_pressed"]
+[connection signal="pressed" from="Arcoiris" to="." method="_on_arcoiris_pressed"]
+[connection signal="pressed" from="Flor" to="." method="_on_flor_pressed"]
+[connection signal="pressed" from="volver" to="." method="_on_volver_pressed"]

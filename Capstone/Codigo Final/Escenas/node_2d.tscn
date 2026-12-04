@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://1w8a1w21tr0s"]
+
+[ext_resource type="Texture2D" uid="uid://bfd0esjjit325" path="res://Imagenes/Inicio.png" id="1_h3eif"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_iijfg"]
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eeo38"]
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+
+[node name="Respiracioncirculo" type="Node2D" unique_id=908522135]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1123618781]
+offset_right = 1151.0
+offset_bottom = 651.0
+texture = ExtResource("1_h3eif")
+
+[node name="Button" type="Button" parent="." unique_id=1486931764]
+offset_left = 355.0
+offset_top = 96.0
+offset_right = 755.0
+offset_bottom = 496.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_iijfg")
+theme_override_styles/hover = SubResource("StyleBoxFlat_eeo38")

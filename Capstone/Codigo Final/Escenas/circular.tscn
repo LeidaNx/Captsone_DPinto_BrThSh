@@ -1,0 +1,206 @@
+[gd_scene format=3 uid="uid://bx004wmt5vvtk"]
+
+[ext_resource type="Script" uid="uid://br1opviwycupb" path="res://Scripts/circular.gd" id="1_fqa7r"]
+[ext_resource type="Texture2D" uid="uid://bmo2iana67rj6" path="res://Imagenes/Inicio.jpg" id="2_fqa7r"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kllkb"]
+bg_color = Color(0.3529412, 0.68235296, 0.7647059, 0.39215687)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bkm7y"]
+bg_color = Color(0.21176471, 0.6901961, 0.5803922, 0.39215687)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ruidu"]
+bg_color = Color(0.6745098, 0.6, 0.29411766, 0.39215687)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jffye"]
+bg_color = Color(0.7176471, 0.5803922, 0.2, 0.39215687)
+corner_radius_top_left = 200
+corner_radius_top_right = 200
+corner_radius_bottom_right = 200
+corner_radius_bottom_left = 200
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fqa7r"]
+bg_color = Color(0.6, 0.6, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sdsnh"]
+bg_color = Color(0.6, 0.6, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_coiqd"]
+bg_color = Color(0.563283, 0.6479009, 0.14538881, 1)
+
+[node name="circular" type="Control" unique_id=53100539]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 48.0
+offset_top = 41.0
+offset_right = 48.0
+offset_bottom = 41.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fqa7r")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1297767894]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.943
+anchor_bottom = 1.08
+offset_right = -1046.336
+offset_bottom = -659.84
+color = Color(0.43160796, 0.7692744, 0.32353672, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1963713826]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -48.0
+offset_top = -41.0
+offset_right = -48.0
+offset_bottom = -41.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_fqa7r")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Label" type="Label" parent="." unique_id=14437012]
+layout_mode = 0
+offset_left = 330.0
+offset_top = 537.0
+offset_right = 721.0
+offset_bottom = 604.0
+
+[node name="CounterLabel" type="Label" parent="." unique_id=1950653761]
+layout_mode = 0
+offset_left = 347.0
+offset_top = 64.0
+offset_right = 670.17737
+offset_bottom = 133.0
+rotation = 0.0037472062
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.80784315, 0, 1)
+theme_override_font_sizes/font_size = 50
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=1256181448]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.21100001
+anchor_top = 0.18300001
+anchor_right = 0.397
+anchor_bottom = 0.23200001
+offset_left = -247.072
+offset_top = -130.58401
+offset_right = 597.656
+offset_bottom = -99.33599
+theme_override_font_sizes/font_size = 37
+
+[node name="Button" type="Button" parent="." unique_id=636354956]
+layout_mode = 0
+offset_left = 393.0
+offset_top = 282.0
+offset_right = 658.0
+offset_bottom = 534.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_kllkb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_bkm7y")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ruidu")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_jffye")
+
+[node name="volver" type="Button" parent="." unique_id=1792949151]
+layout_mode = 0
+offset_left = -15.0
+offset_top = 554.0
+offset_right = 121.0
+offset_bottom = 586.0
+text = "Volver"
+
+[node name="PanelEmocion" type="ColorRect" parent="." unique_id=986216594]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -49.0
+offset_top = -44.0
+offset_right = -46.0
+offset_bottom = -41.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09803922, 0.13725491, 0.21568628, 0.84313726)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelEmocion" unique_id=254833229]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 228.0
+offset_right = 991.0
+offset_bottom = 522.0
+alignment = 1
+
+[node name="PreguntaEmocion" type="Label" parent="PanelEmocion/VBoxContainer" unique_id=2097959322]
+layout_mode = 2
+
+[node name="FilaCaritas" type="HBoxContainer" parent="PanelEmocion/VBoxContainer" unique_id=1402942064]
+layout_mode = 2
+
+[node name="ansioso" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=2111889317]
+layout_mode = 2
+text = "Muy Ansioso "
+
+[node name="nervioso" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=357300195]
+layout_mode = 2
+text = "Nervioso"
+
+[node name="tranquilo" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=2056974218]
+layout_mode = 2
+text = "Tranquilo"
+
+[node name="intro" type="ColorRect" parent="." unique_id=1899063564]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -48.0
+offset_top = -41.0
+offset_right = -48.0
+offset_bottom = -41.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.25490198, 0.23529412, 0.1882353, 0.7529412)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="intro" unique_id=1355868563]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 181.0
+offset_right = 1141.0
+offset_bottom = 555.0
+
+[node name="intruccion" type="Label" parent="intro/VBoxContainer" unique_id=2147109588]
+layout_mode = 2
+text = "¡Vamos a calmar nuestra mente juntos!
+1. Mantén presionado el botón mientras tomas aire lento por tu nariz y ves subir la barra azul.
+2. Aguanta el aire un ratito cuando la barra se ponga amarilla.
+3. Suelta el botón cuando se ponga verde y bota todo el aire despacio.
+"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="entendido" type="Button" parent="intro/VBoxContainer" unique_id=14280653]
+custom_minimum_size = Vector2(240, 55)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_fqa7r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_sdsnh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_coiqd")
+text = "Entendido"

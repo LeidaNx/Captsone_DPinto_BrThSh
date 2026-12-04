@@ -1,0 +1,139 @@
+[gd_scene format=3 uid="uid://3ln8bd8k7kuf"]
+
+[ext_resource type="Script" uid="uid://23sjaskoa5yx" path="res://Scripts/respiracion.gd" id="1_vhohm"]
+[ext_resource type="Texture2D" uid="uid://bmo2iana67rj6" path="res://Imagenes/Inicio.jpg" id="2_2u48h"]
+[ext_resource type="Script" uid="uid://0jgcphd7y3lj" path="res://Escenas/RespiracionArco.gd" id="2_x0qdo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2u48h"]
+bg_color = Color(0.6, 0.6, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cs7bn"]
+bg_color = Color(0.6, 0.6, 0.18039216, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fw5nq"]
+bg_color = Color(0.563283, 0.6479009, 0.14538881, 1)
+
+[node name="Arcoiris" type="Control" unique_id=1218568284]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_vhohm")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1621311535]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_2u48h")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=453432195]
+visible = false
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0.56078434, 0.1764706, 1, 1)
+
+[node name="ContadorLabel" type="Label" parent="." unique_id=2041024915]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 53.0
+offset_right = 491.0
+offset_bottom = 122.0
+theme_override_font_sizes/font_size = 50
+
+[node name="ArcoirisAnimado" type="Node2D" parent="." unique_id=1097292523]
+position = Vector2(575, 404)
+script = ExtResource("2_x0qdo")
+
+[node name="BotonAccion" type="Button" parent="." unique_id=786831546]
+layout_mode = 0
+offset_left = 418.0
+offset_top = 559.0
+offset_right = 691.0
+offset_bottom = 590.0
+text = "Mantén presionado para INHALAR"
+
+[node name="volver" type="Button" parent="." unique_id=583201794]
+layout_mode = 0
+offset_left = 10.0
+offset_top = 555.0
+offset_right = 146.0
+offset_bottom = 587.0
+text = "Volver"
+
+[node name="PanelEmocion" type="ColorRect" parent="." unique_id=308033468]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.09803922, 0.13725491, 0.21568628, 0.84313726)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelEmocion" unique_id=1405951827]
+layout_mode = 0
+offset_left = 389.0
+offset_top = 292.0
+offset_right = 946.0
+offset_bottom = 586.0
+alignment = 1
+
+[node name="PreguntaEmocion" type="Label" parent="PanelEmocion/VBoxContainer" unique_id=633040997]
+layout_mode = 2
+
+[node name="FilaCaritas" type="HBoxContainer" parent="PanelEmocion/VBoxContainer" unique_id=1998934023]
+layout_mode = 2
+
+[node name="ansioso" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=175878655]
+layout_mode = 2
+text = "Muy Ansioso "
+
+[node name="nervioso" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=67576331]
+layout_mode = 2
+text = "Nervioso"
+
+[node name="tranquilo" type="Button" parent="PanelEmocion/VBoxContainer/FilaCaritas" unique_id=385816423]
+layout_mode = 2
+text = "Tranquilo"
+
+[node name="intro" type="ColorRect" parent="." unique_id=1153626965]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.11764706, 0.22745098, 0.37254903, 0.7176471)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="intro" unique_id=800371471]
+layout_mode = 0
+offset_left = 5.0
+offset_top = 181.0
+offset_right = 1141.0
+offset_bottom = 555.0
+
+[node name="intruccion" type="Label" parent="intro/VBoxContainer" unique_id=2098381174]
+layout_mode = 2
+text = "¡Vamos a oler una flor mágica!
+1. Mantén presionado el botón para oler la flor suave y profundamente mientras se abre.
+2. Guarda el aroma adentro por un momento cuando la flor esté abierta.
+3. Suelta el botón y sopla suavecito para ver volar el polen.
+"
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="entendido" type="Button" parent="intro/VBoxContainer" unique_id=1409553324]
+custom_minimum_size = Vector2(240, 55)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_2u48h")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_cs7bn")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fw5nq")
+text = "Entendido"

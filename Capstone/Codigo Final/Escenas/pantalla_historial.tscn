@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://byobrsgceub0y"]
+
+[ext_resource type="Script" uid="uid://b0jpe0h8umbod" path="res://Scripts/pantalla_historial.gd" id="1_3iyv8"]
+[ext_resource type="Texture2D" uid="uid://dk7jjo6utjeno" path="res://Imagenes/dia.jpg" id="2_xdwb5"]
+
+[node name="PantallaHistorial" type="Control" unique_id=1498205377]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3iyv8")
+
+[node name="Fondo" type="ColorRect" parent="." unique_id=566131678]
+layout_mode = 0
+offset_left = 257.0
+offset_top = 44.0
+offset_right = 944.0
+offset_bottom = 391.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1531481427]
+layout_mode = 0
+offset_right = 1151.0
+offset_bottom = 648.0
+texture = ExtResource("2_xdwb5")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="ScrollHistorial" type="ScrollContainer" parent="." unique_id=1410430205]
+layout_mode = 0
+offset_left = 295.0
+offset_right = 1150.0
+offset_bottom = 426.0
+
+[node name="ListaContenedor" type="VBoxContainer" parent="ScrollHistorial" unique_id=266563089]
+layout_mode = 2
+
+[node name="volver" type="Button" parent="." unique_id=1832114507]
+layout_mode = 0
+offset_left = 261.0
+offset_top = 477.0
+offset_right = 413.0
+offset_bottom = 557.0
+text = "Volver"
+
+[node name="abrircarpeta" type="Button" parent="." unique_id=1456295963]
+layout_mode = 0
+offset_left = 486.0
+offset_top = 477.0
+offset_right = 703.0
+offset_bottom = 557.0
+text = "Abrir Carpeta de Guardado"
+
+[node name="borrar" type="Button" parent="." unique_id=241917044]
+layout_mode = 0
+offset_left = 768.0
+offset_top = 476.0
+offset_right = 933.0
+offset_bottom = 556.0
+text = "Borrar"
